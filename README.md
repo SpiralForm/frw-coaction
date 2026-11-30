@@ -28,4 +28,4 @@ Install NumPolyLog separately, then load `symbology.m`, `frwbasis.m`, and `frwlo
 
 ## Authors
 
-Alexander J. McLeod, Andrzej Pokraka and Lecheng Ren
+Andrew J. McLeod, Andrzej Pokraka and Lecheng Ren
